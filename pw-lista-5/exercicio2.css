@@ -1,0 +1,9 @@
+a{
+    color: blueviolet;
+}
+a:hover{
+    color: blue;
+}
+a:visited{
+    color: chartreuse;
+}

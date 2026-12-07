@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora Simples</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Calculadora Simples</h1>
+
+        <div class="calculadora">
+            <!-- Visor da calculadora -->
+            <input type="text" id="visor" readonly>
+
+            <!-- Grade de botões -->
+            <div class="botoes">
+                <button onclick="limpar()">C</button>
+                <button onclick="inserir('√')">√</button>
+                        <button onclick="inserir('%')">%</button>
+                        <button onclick="inserir('/')">÷</button>
+
+                        <button onclick="inserir('7')">7</button>
+                        <button onclick="inserir('8')">8</button>
+                        <button onclick="inserir('9')">9</button>
+                        <button onclick="inserir('*')">×</button>
+
+                        <button onclick="inserir('4')">4</button>
+                        <button onclick="inserir('5')">5</button>
+                        <button onclick="inserir('6')">6</button>
+                        <button onclick="inserir('-')">-</button>
+
+                        <button onclick="inserir('1')">1</button>
+                        <button onclick="inserir('2')">2</button>
+                        <button onclick="inserir('3')">3</button>
+                        <button onclick="inserir('+')">+</button>
+
+                        <button onclick="limpar('π')">π</button>
+                        <button onclick="inserir('0')">0</button>
+                        <button onclick="inserir('.')">.</button>
+                        <button onclick="calcular()">=</button>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

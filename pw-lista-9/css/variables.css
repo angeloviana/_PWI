@@ -1,0 +1,31 @@
+:root {
+  /* Paleta de cores */
+  --color-primary: #6c63ff;
+  --color-primary-dark: #5148d8;
+  --color-dark: #17182b;
+  --color-text: #6a6ea0;
+  --color-muted: #575861;
+  --color-background: #e2e2e9;
+  --color-white: #ffffff;
+  --color-border: #e7e7f0;
+
+  /* Tipografia: tamanhos definidos em rem */
+  --font-family: Arial, Helvetica, sans-serif;
+  --font-small: 0.875rem;
+  --font-normal: 1rem;
+  --font-medium: 1.25rem;
+  --font-large: 2rem;
+  --font-title: clamp(2.5rem, 6vw, 4.5rem);
+
+  /* Espaçamentos */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+
+  /* Outros padrões */
+  --radius: 1rem;
+  --shadow: 0 12px 35px rgba(23, 24, 43, 0.08);
+  --container-width: 1100px;
+}

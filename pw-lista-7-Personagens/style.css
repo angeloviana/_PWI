@@ -1,0 +1,215 @@
+/* =========================
+   CONFIGURAÇÕES GERAIS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.65),
+            rgba(0, 0, 0, 0.65)),
+        url("imagens/liga-da-justiça.jpg");
+    background-size: cover;
+    background-position: center top;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+/* =========================
+   CABEÇALHO
+========================= */
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px 20px;
+    margin-bottom: 30px;
+    background-color: transparent;   
+    color: white;
+    border-radius: 0 0 15px 15px;
+}
+header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 25px 40px;
+    margin-bottom: 30px;
+background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+
+    border-radius: 0 0 15px 15px;
+}
+
+/* Logo da DC no lado esquerdo */
+.logo-dc {
+    position: absolute;
+    left: 40px;
+
+    width: 80px;
+    height: 80px;
+
+    object-fit: contain;
+}
+
+/* Mantém o título centralizado */
+.titulo-header {
+    text-align: center;
+}
+
+.titulo-header h1 {
+    margin: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.titulo-header p {
+    margin: 8px 0 0;
+}
+header img{
+    display: flex;
+    justify-content: right;
+    gap: 30px;
+    padding: 1px 1px; 
+
+    ;
+    width: 20%;
+    height: 20%;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    width: 30%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+header p {
+    font-size: 16px;
+    background-color: rgb(0, 0, 0);
+}
+
+/* =========================
+   CONTAINER DOS CARDS
+========================= */
+
+.personagens {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    padding: 50px 30px;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.card {
+    display: flex;
+    flex-direction: column;
+    width: 280px;
+    min-height: 450px;
+    background-color: white;
+    color: #222;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    transition: transform 0.5s ease,
+                box-shadow 0.5s ease;
+}
+
+/* =========================
+   IMAGEM
+========================= */
+
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+/* =========================
+   CONTEÚDO
+========================= */
+
+.conteudo {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.conteudo h2 {
+    margin-bottom: 12px;
+    font-size: 25px;
+}
+
+.conteudo p {
+    line-height: 1.5;
+    font-size: 15px;
+}
+
+/* =========================
+   HOVER
+========================= */
+
+.card:hover {
+    transform: translateY(-12px) scale(1.03);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.6);
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.75);
+    color: white;
+    gap: 4px;
+}
+
+footer p {
+    margin: 0;
+    padding: 5px 0;
+}
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 700px) {
+
+    .personagens {
+        flex-direction: column;
+        align-items: center;
+        padding: 30px 15px;
+    }
+
+    .card {
+        width: 90%;
+        max-width: 320px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+}

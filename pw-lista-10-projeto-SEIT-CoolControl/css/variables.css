@@ -1,0 +1,19 @@
+/* Variáveis globais: cores, tipografia e espaçamentos. */
+:root {
+    --cor-fundo: #f6f6fdc5;
+    --cor-superficie: #536c8b;
+    --cor-texto: #235383;
+    --cor-texto-secundario: #aec2d6;
+    --cor-destaque: #59e3d1;
+    --cor-borda: #35516a;
+    --fonte-principal: Arial, Helvetica, sans-serif;
+    --tamanho-texto: 1rem;
+    --tamanho-titulo: 3rem;
+    --tamanho-subtitulo: 2rem;
+    --espaco-pequeno: 0.75rem;
+    --espaco-medio:5rem;
+    --espaco-grande: 4rem;
+    --largura-container: 90%;
+    --largura-maxima: 72rem;
+    --raio-borda: 1rem;
+}

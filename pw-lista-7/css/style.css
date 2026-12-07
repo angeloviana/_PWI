@@ -1,0 +1,284 @@
+/* ==========================================
+   CONFIGURAÇÕES GERAIS
+   ========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    background-color: #f2f2f2;
+
+    color: #333;
+
+    min-height: 100vh;
+}
+
+
+/* ==========================================
+   CABEÇALHO
+   ========================================== */
+
+header {
+    background-color: #222;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 30px 20px;
+
+    margin-bottom: 30px;
+}
+
+
+header h1 {
+    font-size: 32px;
+}
+
+
+/* ==========================================
+   CONTAINER DOS PRODUTOS
+   ========================================== */
+
+.container {
+
+    /*
+       Ativa o Flexbox
+    */
+    display: flex;
+
+
+    /*
+       Permite que os cards
+       passem para a linha seguinte
+    */
+    flex-wrap: wrap;
+
+
+    /*
+       Espaçamento entre os cards
+    */
+    gap: 20px;
+
+
+    /*
+       Centraliza os cards
+    */
+    justify-content: center;
+
+
+    /*
+       Largura do catálogo
+    */
+    width: 90%;
+
+    max-width: 1200px;
+
+
+    /*
+       Centraliza o container
+    */
+    margin: 0 auto;
+
+    padding-bottom: 40px;
+}
+
+
+/* ==========================================
+   CARD
+   ========================================== */
+
+.card {
+
+    /*
+       Largura inicial do card
+    */
+    flex: 1 1 250px;
+
+
+    /*
+       Limite de largura
+    */
+    max-width: 280px;
+
+
+    /*
+       Fundo branco
+    */
+    background-color: white;
+
+
+    /*
+       Espaçamento interno
+    */
+    padding: 20px;
+
+
+    /*
+       Bordas arredondadas
+    */
+    border-radius: 10px;
+
+
+    /*
+       Sombra
+    */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+
+
+    /*
+       Organização interna
+    */
+    display: flex;
+
+    flex-direction: column;
+
+
+    /*
+       Animação
+    */
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+
+/* ==========================================
+   EFEITO AO PASSAR O MOUSE
+   ========================================== */
+
+.card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+
+/* ==========================================
+   IMAGEM DO PRODUTO
+   ========================================== */
+
+.card img {
+
+    width: 100%;
+
+    height: 220px;
+
+    object-fit: contain;
+
+    margin-bottom: 15px;
+}
+
+
+/* ==========================================
+   TÍTULO
+   ========================================== */
+
+.card h2 {
+
+    font-size: 22px;
+
+    margin-bottom: 10px;
+
+    color: #222;
+}
+
+
+/* ==========================================
+   DESCRIÇÃO
+   ========================================== */
+
+.card p {
+
+    font-size: 15px;
+
+    line-height: 1.5;
+
+    color: #666;
+
+    /*
+       Faz os cards terem
+       descrições com altura
+       semelhante
+    */
+    flex-grow: 1;
+
+    margin-bottom: 15px;
+}
+
+
+/* ==========================================
+   PREÇO
+   ========================================== */
+
+.card span {
+
+    display: block;
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+    color: #159447;
+
+    margin-bottom: 15px;
+}
+
+
+/* ==========================================
+   BOTÃO
+   ========================================== */
+
+.card button {
+
+    border: none;
+
+    background-color: #222;
+
+    color: white;
+
+    padding: 12px;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    transition: background-color 0.3s ease;
+}
+
+
+/* ==========================================
+   HOVER DO BOTÃO
+   ========================================== */
+
+.card button:hover {
+
+    background-color: #159447;
+}
+
+/* ==========================================
+   RODAPÉ
+   ========================================== */
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 25px;
+
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 5px;
+}
