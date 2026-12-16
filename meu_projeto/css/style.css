@@ -72,4 +72,20 @@ label{
     object-position: center;
     height: 200px;
     margin: 10px;
-}   
+} 
+
+.container .imagem img{
+    position: absolute;
+    display: grid;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+    gap: 10px;
+}
+
+.coluna{
+    flex: 3;
+    display: flex;
+    padding: 15px;
+}
