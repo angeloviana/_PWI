@@ -1,67 +1,80 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-header{
-    background-color: #333;
+header {
+    background-color: rgba(0, 0, 0, 0.5);
     color: #fff;
     padding: 20px;
     text-align: center;
-} 
+}
 
-body{
+body {
+    background-image: url('../imagens/ceu-com-nuvens.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
     font-family: Arial, sans-serif;
     line-height: 1.6;
     background-color: #f4f4f4;
     padding: 20px;
 }
 
-.container{
-    max-width: 800px;
-    margin: auto;
+.imagem {
+    max-width: 100%;
+    height: auto;
+}
+
+.container {
+    max-width: 1200px;
+    width: 98%;
+    margin: 0 auto;
     background: #fff;
     padding: 20px;
-    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
     text-align: center;
     font-family: Verdana, sans-serif;
 }
 
-.list-item{
+.list-item {
     padding: 10px;
     border-bottom: 1px solid #ccc;
 }
 
-.container h1{
+.container h1 {
     text-align: center;
     margin-bottom: 20px;
 }
 
-.formulario{
+.formulario {
     display: flex;
     flex-direction: column;
 }
 
-label{
+label {
     margin-bottom: 5px;
     font-size: 14px;
     font-weight: bold;
 }
 
-.tabela{
+.tabela {
     width: 100%;
     border-collapse: collapse;
     margin-top: 20px;
 }
 
-.tabela th, .tabela td{
+.tabela th,
+.tabela td {
     border: 1px solid #ccc;
     padding: 10px;
     text-align: left;
 }
 
-.imagem{
+.imagem {
     position: relative;
     border-radius: 20px;
     height: 100%;
@@ -72,9 +85,9 @@ label{
     object-position: center;
     height: 200px;
     margin: 10px;
-} 
+}
 
-.container .imagem img{
+.container .imagem img {
     position: absolute;
     display: grid;
     width: 100%;
@@ -84,7 +97,7 @@ label{
     gap: 10px;
 }
 
-.coluna{
+.coluna {
     flex: 3;
     display: flex;
     padding: 15px;
