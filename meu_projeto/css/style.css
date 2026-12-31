@@ -101,13 +101,13 @@ label {
     height: 100%;
     border-radius: 20px;
     object-fit: cover;
-    gap: 10px;
+    gap: 5px;
 }
 
 .coluna {
     flex: 3;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    gap: 10px;
+    gap: 15px;
     padding: 15px;
 }
